@@ -1,0 +1,41 @@
+erDiagram
+    USER ||--o{ TEAM : creates
+    USER ||--o{ TEAM_MEMBER : is_part_of
+    TEAM ||--o{ TEAM_MEMBER : has
+    TEAM ||--o{ PROJECT : contains
+    PROJECT ||--o{ TASK : contains
+    USER ||--o{ TASK : assigned_to
+    USER ||--o{ ACTIVITY : performs
+    USER ||--o{ NOTIFICATION : receives
+
+    USER {
+        string name
+        string email
+        string password
+        string role
+    }
+
+    TEAM {
+        string name
+        string description
+        objectId createdBy
+    }
+
+    PROJECT {
+        string name
+        string description
+        string status
+        date startDate
+        date endDate
+        objectId team
+    }
+
+    TASK {
+        string title
+        string description
+        string status
+        string priority
+        date dueDate
+        objectId project
+        objectId assignedTo
+    }

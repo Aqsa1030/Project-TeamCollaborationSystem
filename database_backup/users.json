@@ -1,0 +1,1 @@
+{"_id":{"$oid":"6a719743a9235ad899d6196f"},"name":"John Doe","email":"john2@example.com","password":"$2b$10$nVIelOzwxD0apU9QH3g8XuoAi/oe32QMygaFl4/xxXb69y3ybe56.","role":"member","createdAt":{"$date":"2026-08-04T07:39:47.739Z"},"updatedAt":{"$date":"2026-08-04T07:39:47.739Z"},"__v":0}
